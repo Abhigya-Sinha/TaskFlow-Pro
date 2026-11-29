@@ -1,0 +1,16 @@
+weather-dashboard/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── SearchBar.jsx
+│   │   └── WeatherCard.jsx
+│   ├── services/
+│   │   └── weatherService.js
+│   ├── styles/
+│   │   └── dashboard.css
+│   ├── App.jsx
+│   └── index.js
+├── .gitignore
+├── package.json
+└── README.md
